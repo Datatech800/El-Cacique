@@ -367,26 +367,9 @@ button {
   padding-bottom: 2rem;
   max-width: calc(var(--container) + var(--gutter) * 2);
 }
-.hero__eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
-  font-family: var(--font-title);
-  font-size: 1rem;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--orange);
-}
-.hero__eyebrow::before {
-  content: "";
-  width: 34px;
-  height: 3px;
-  background: var(--orange);
-  border-radius: 2px;
-}
 .hero__title {
   max-width: 13ch;
+  font-family: var(--font-title);
   font-size: clamp(3rem, 7vw, 5.6rem);
   font-weight: 800;
   line-height: 0.95;
