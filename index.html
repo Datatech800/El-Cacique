@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ferretería Cacique | Herramientas y materiales en Mar del Plata</title>
+  <meta name="description" content="Ferretería Cacique: 60 años de calidad en Mar del Plata. Herramientas, materiales de construcción y distribuidor oficial de Milwaukee. Av. Independencia 3199 (esq. San Lorenzo).">
+  <meta name="theme-color" content="#1F2224">
+  <link rel="icon" type="image/png" href="assets/brand/brand1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__brand" aria-label="Ferretería Cacique - Inicio">
+        <img src="assets/brand/brand1.png" alt="Logo de Ferretería Cacique" class="navbar__logo" width="54" height="54">
+        <span class="navbar__name"><span>Ferretería</span><strong>Cacique</strong></span>
+      </a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="navbar__menu" id="navMenu" aria-label="Navegación principal">
+        <ul class="navbar__links">
+          <li><a href="#inicio" class="nav-link is-active">Inicio</a></li>
+          <li><a href="#ofertas" class="nav-link">Ofertas</a></li>
+          <li><a href="#milwaukee" class="nav-link">Milwaukee</a></li>
+          <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+          <li><a href="#sucursal" class="nav-link">Sucursal</a></li>
+        </ul>
+        <a href="#" class="btn btn--orange navbar__cta" data-wa="Hola! Quiero hacer una consulta a Ferretería Cacique.">Consultar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO / CARRUSEL ===================== -->
+    <section class="hero" id="inicio" aria-roledescription="carrusel" aria-label="Destacados de Ferretería Cacique">
+      <div class="hero__track" id="heroTrack">
+        <div class="hero__slide" style="--bg: url('assets/hero/foto5.jpg')" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
+          <div class="container hero__content">
+            <span class="hero__eyebrow">Ferretería Cacique · 60 años en Mar del Plata</span>
+            <h1 class="hero__title">Todo para tu proyecto</h1>
+            <p class="hero__text">Herramientas confiables para el hogar, la obra y el taller.</p>
+            <div class="hero__actions">
+              <a href="#ofertas" class="btn btn--orange btn--lg">Explorar herramientas</a>
+              <a href="#" class="btn btn--ghost btn--lg" data-wa="Hola! Quiero hacer una consulta a Ferretería Cacique.">Consultar por WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__slide" style="--bg: url('assets/hero/foto6.jpg')" role="group" aria-roledescription="diapositiva" aria-label="2 de 3">
+          <div class="container hero__content">
+            <span class="hero__eyebrow">Obra y construcción</span>
+            <p class="hero__title">Materiales para cada etapa de tu obra</p>
+            <p class="hero__text">Cemento, cal y todo lo que necesitás para avanzar. Stock permanente y precios claros.</p>
+            <div class="hero__actions">
+              <a href="#ofertas" class="btn btn--orange btn--lg">Ver ofertas</a>
+              <a href="#" class="btn btn--ghost btn--lg" data-wa="Hola! Quiero consultar por materiales de construcción.">Consultar por WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__slide" style="--bg: url('assets/hero/foto7.jpg')" role="group" aria-roledescription="diapositiva" aria-label="3 de 3">
+          <div class="container hero__content">
+            <span class="hero__eyebrow">Atención personalizada</span>
+            <p class="hero__title">Asesoramiento de gente que sabe</p>
+            <p class="hero__text">Te ayudamos a elegir la herramienta correcta. Visitanos en Av. Independencia 3199.</p>
+            <div class="hero__actions">
+              <a href="#sucursal" class="btn btn--orange btn--lg">Conocé la sucursal</a>
+              <a href="#" class="btn btn--ghost btn--lg" data-wa="Hola! Necesito asesoramiento para elegir una herramienta.">Consultar por WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="hero__arrow hero__arrow--prev" id="heroPrev" type="button" aria-label="Diapositiva anterior">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="hero__arrow hero__arrow--next" id="heroNext" type="button" aria-label="Diapositiva siguiente">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+
+      <div class="hero__dots" id="heroDots" role="tablist" aria-label="Elegir diapositiva"></div>
+      <div class="hero__bar" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===================== MARCAS / MARQUEE ===================== -->
+    <section class="brands" aria-label="Marcas que comercializamos">
+      <div class="container">
+        <p class="brands__label">Trabajamos con las mejores marcas del mercado</p>
+      </div>
+      <div class="marquee">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span class="marquee__item"><img src="assets/marcas/bahco.png" alt="Bahco" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/bosch.png" alt="Bosch" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/bremen.png" alt="Bremen" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/dewalt.png" alt="DeWalt" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/hilti.png" alt="Hilti" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/knipex.png" alt="Knipex" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/makita.png" alt="Makita" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/metabo.png" alt="Metabo" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/milwaukee.png" alt="Milwaukee" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/stanley.png" alt="Stanley" width="768" height="432"></span>
+          </div>
+          <div class="marquee__group" aria-hidden="true">
+            <span class="marquee__item"><img src="assets/marcas/bahco.png" alt="" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/bosch.png" alt="" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/bremen.png" alt="" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/dewalt.png" alt="" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/hilti.png" alt="" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/knipex.png" alt="" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/makita.png" alt="" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/metabo.png" alt="" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/milwaukee.png" alt="" width="768" height="432"></span>
+            <span class="marquee__item"><img src="assets/marcas/stanley.png" alt="" width="768" height="432"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OFERTAS ===================== -->
+    <section class="section offers" id="ofertas">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__eyebrow">Precios pensados para vos</span>
+          <h2 class="section__title">Algunas de nuestras ofertas</h2>
+          <p class="section__text">Herramientas, materiales y accesorios con descuento real. Consultá stock y disponibilidad por WhatsApp o en el local.</p>
+        </header>
+
+        <div class="offers__grid">
+          <article class="product reveal">
+            <div class="product__media">
+              <span class="product__tag">Oferta</span>
+              <img src="assets/tools/talado.jpg" alt="Taladro percutor inalámbrico 20V con dos baterías" width="720" height="720" loading="lazy">
+            </div>
+            <div class="product__body">
+              <span class="product__cat">Herramientas eléctricas</span>
+              <h3 class="product__name">Taladro percutor inalámbrico 20V</h3>
+              <p class="product__desc">Con 2 baterías, cargador rápido y maletín.</p>
+              <div class="product__prices">
+                <span class="product__old">$ 154.900</span>
+                <span class="product__price">$ 129.900</span>
+              </div>
+              <a href="#" class="btn btn--orange btn--block" data-wa="Hola! Quiero consultar por la oferta del Taladro percutor inalámbrico 20V ($ 129.900).">Consultar</a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <div class="product__media">
+              <img src="assets/tools/percutor.jpg" alt="Rotomartillo SDS Plus 800W" width="720" height="720" loading="lazy">
+            </div>
+            <div class="product__body">
+              <span class="product__cat">Herramientas eléctricas</span>
+              <h3 class="product__name">Rotomartillo SDS Plus 800W</h3>
+              <p class="product__desc">Ideal para perforar hormigón y mampostería.</p>
+              <div class="product__prices">
+                <span class="product__price">$ 189.900</span>
+              </div>
+              <a href="#" class="btn btn--orange btn--block" data-wa="Hola! Quiero consultar por el Rotomartillo SDS Plus 800W ($ 189.900).">Consultar</a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <div class="product__media">
+              <span class="product__tag">Oferta</span>
+              <img src="assets/tools/moladora.jpg" alt="Amoladora angular 115 mm 850W" width="720" height="720" loading="lazy">
+            </div>
+            <div class="product__body">
+              <span class="product__cat">Herramientas eléctricas</span>
+              <h3 class="product__name">Amoladora angular 115 mm 850W</h3>
+              <p class="product__desc">Corte y desbaste. Disco incluido.</p>
+              <div class="product__prices">
+                <span class="product__old">$ 104.900</span>
+                <span class="product__price">$ 89.900</span>
+              </div>
+              <a href="#" class="btn btn--orange btn--block" data-wa="Hola! Quiero consultar por la oferta de la Amoladora angular 115 mm 850W ($ 89.900).">Consultar</a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <div class="product__media">
+              <img src="assets/tools/circular.jpg" alt="Sierra circular 185 mm 1400W" width="720" height="720" loading="lazy">
+            </div>
+            <div class="product__body">
+              <span class="product__cat">Herramientas eléctricas</span>
+              <h3 class="product__name">Sierra circular 185 mm 1400W</h3>
+              <p class="product__desc">Cortes rectos y precisos en madera.</p>
+              <div class="product__prices">
+                <span class="product__price">$ 159.900</span>
+              </div>
+              <a href="#" class="btn btn--orange btn--block" data-wa="Hola! Quiero consultar por la Sierra circular 185 mm 1400W ($ 159.900).">Consultar</a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <div class="product__media">
+              <img src="assets/tools/llaves.jpg" alt="Juego de llaves combinadas de 12 piezas" width="720" height="720" loading="lazy">
+            </div>
+            <div class="product__body">
+              <span class="product__cat">Herramientas manuales</span>
+              <h3 class="product__name">Juego de llaves combinadas x 12</h3>
+              <p class="product__desc">Acero cromo vanadio. Medidas de 6 a 22 mm.</p>
+              <div class="product__prices">
+                <span class="product__price">$ 39.900</span>
+              </div>
+              <a href="#" class="btn btn--orange btn--block" data-wa="Hola! Quiero consultar por el Juego de llaves combinadas x 12 ($ 39.900).">Consultar</a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <div class="product__media">
+              <img src="assets/tools/martillo.jpg" alt="Martillo de uña 16 oz" width="720" height="720" loading="lazy">
+            </div>
+            <div class="product__body">
+              <span class="product__cat">Herramientas manuales</span>
+              <h3 class="product__name">Martillo de uña 16 oz</h3>
+              <p class="product__desc">Mango de fibra de vidrio antideslizante.</p>
+              <div class="product__prices">
+                <span class="product__price">$ 16.900</span>
+              </div>
+              <a href="#" class="btn btn--orange btn--block" data-wa="Hola! Quiero consultar por el Martillo de uña 16 oz ($ 16.900).">Consultar</a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <div class="product__media">
+              <img src="assets/tools/pinzas.jpg" alt="Pinza universal de 8 pulgadas" width="720" height="720" loading="lazy">
+            </div>
+            <div class="product__body">
+              <span class="product__cat">Herramientas manuales</span>
+              <h3 class="product__name">Pinza universal 8"</h3>
+              <p class="product__desc">Acero forjado con mangos aislantes.</p>
+              <div class="product__prices">
+                <span class="product__price">$ 18.900</span>
+              </div>
+              <a href="#" class="btn btn--orange btn--block" data-wa="Hola! Quiero consultar por la Pinza universal 8 pulgadas ($ 18.900).">Consultar</a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <div class="product__media">
+              <span class="product__tag">Oferta</span>
+              <img src="assets/tools/cinta.jpg" alt="Cinta métrica de 5 metros" width="720" height="720" loading="lazy">
+            </div>
+            <div class="product__body">
+              <span class="product__cat">Medición</span>
+              <h3 class="product__name">Cinta métrica 5 m</h3>
+              <p class="product__desc">Cinta ancha de 19 mm con traba y clip.</p>
+              <div class="product__prices">
+                <span class="product__old">$ 12.500</span>
+                <span class="product__price">$ 9.900</span>
+              </div>
+              <a href="#" class="btn btn--orange btn--block" data-wa="Hola! Quiero consultar por la oferta de la Cinta métrica 5 m ($ 9.900).">Consultar</a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <div class="product__media">
+              <img src="assets/tools/cemento.jpg" alt="Bolsa de cemento Portland CP40 de 25 kg" width="720" height="720" loading="lazy">
+            </div>
+            <div class="product__body">
+              <span class="product__cat">Construcción</span>
+              <h3 class="product__name">Cemento Portland CP40 · 25 kg</h3>
+              <p class="product__desc">Para hormigón, carpetas y mampostería.</p>
+              <div class="product__prices">
+                <span class="product__price">$ 14.900</span>
+              </div>
+              <a href="#" class="btn btn--orange btn--block" data-wa="Hola! Quiero consultar por el Cemento Portland CP40 de 25 kg ($ 14.900).">Consultar</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="offers__note">Precios en pesos argentinos, con IVA incluido. Valores de referencia sujetos a cambios sin previo aviso.</p>
+      </div>
+    </section>
+
+    <!-- ===================== MILWAUKEE ===================== -->
+    <section class="milwaukee" id="milwaukee" aria-labelledby="milwaukeeTitle">
+      <div class="container">
+        <div class="milwaukee__card reveal">
+          <div class="milwaukee__logo">
+            <img src="assets/marcas/milwaukee.png" alt="Milwaukee" width="768" height="432" loading="lazy">
+          </div>
+          <div class="milwaukee__content">
+            <span class="milwaukee__eyebrow">Somos distribuidores oficiales</span>
+            <h2 class="milwaukee__title" id="milwaukeeTitle">Durabilidad y performance</h2>
+            <p class="milwaukee__text">Repuestos y accesorios originales.</p>
+            <div class="milwaukee__actions">
+              <a href="#" class="btn btn--white btn--lg" data-wa="Hola! Quiero consultar por productos y repuestos originales Milwaukee.">Consultar</a>
+              <a href="#ofertas" class="btn btn--outline-white btn--lg">Ver catálogo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 60 AÑOS DE CALIDAD ===================== -->
+    <section class="section experience" id="nosotros">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <span class="section__eyebrow">Desde 1966 acompañando a Mar del Plata</span>
+          <h2 class="section__title">60 años de calidad</h2>
+          <p class="section__text">Tres generaciones de trabajo, cercanía y compromiso. Por eso miles de vecinos, profesionales y empresas eligen Cacique todos los días.</p>
+        </header>
+
+        <div class="experience__grid">
+          <article class="feature reveal">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="feature__title">Atención personalizada</h3>
+            <p class="feature__text">Te asesoramos según tu proyecto, con la experiencia de 60 años detrás del mostrador.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+            </div>
+            <h3 class="feature__title">Insumos de calidad</h3>
+            <p class="feature__text">Trabajamos con marcas líderes y productos originales, seleccionados para durar.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3.3 8.1L12 13l8.7-4.9"/><path d="M12 13v8"/></svg>
+            </div>
+            <h3 class="feature__title">Stock permanente</h3>
+            <p class="feature__text">Herramientas y materiales disponibles para que tu obra no se frene.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4L11 3.8H4v7l9.6 9.6a2 2 0 0 0 2.8 0l4.2-4.2a2 2 0 0 0 0-2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+            </div>
+            <h3 class="feature__title">Precios justos</h3>
+            <p class="feature__text">Ofertas reales, presupuestos claros y financiación según tu necesidad.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SUCURSAL ===================== -->
+    <section class="section branch" id="sucursal">
+      <div class="container">
+        <header class="section__head">
+          <span class="section__eyebrow">Mar del Plata · Argentina</span>
+          <h2 class="section__title">Conocé nuestra sucursal</h2>
+          <p class="section__text">Un solo lugar, todo lo que necesitás. Te esperamos en el corazón de la ciudad.</p>
+        </header>
+
+        <div class="branch__layout">
+          <div class="branch__info reveal">
+            <div class="info-item">
+              <div class="info-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h3 class="info-item__title">Dirección</h3>
+                <p class="info-item__text">Av. Independencia 3199 (esq. San Lorenzo)<br>Mar del Plata, Buenos Aires</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </div>
+              <div class="info-item__body">
+                <h3 class="info-item__title">Horarios de atención</h3>
+                <ul class="hours">
+                  <li><span>Lunes a viernes</span><strong>07:30 a 18:00</strong></li>
+                  <li><span>Sábados</span><strong>08:00 a 13:00</strong></li>
+                  <li><span>Domingos y feriados</span><strong>Cerrado</strong></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="branch__actions">
+              <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Independencia%203199%2C%20Mar%20del%20Plata%2C%20Buenos%20Aires" class="btn btn--orange" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+              <a href="#" class="btn btn--dark" data-wa="Hola! Quiero hacer una consulta a Ferretería Cacique.">Escribinos</a>
+            </div>
+          </div>
+
+          <div class="branch__map reveal">
+            <iframe
+              title="Ubicación de Ferretería Cacique en Av. Independencia 3199, Mar del Plata"
+              src="https://www.google.com/maps?q=Av.%20Independencia%203199%2C%20Mar%20del%20Plata%2C%20Buenos%20Aires&amp;z=16&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="footer__logo-link" aria-label="Ferretería Cacique - Inicio">
+          <img src="assets/brand/brand1.png" alt="Logo de Ferretería Cacique" class="footer__logo" width="76" height="76" loading="lazy">
+          <span class="footer__name"><span>Ferretería</span><strong>Cacique</strong></span>
+        </a>
+        <p class="footer__about">60 años acompañando a vecinos, profesionales y empresas de Mar del Plata con herramientas y materiales de calidad.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Ferretería Cacique">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-link social-link--wa" data-wa="Hola! Quiero hacer una consulta a Ferretería Cacique." aria-label="WhatsApp de Ferretería Cacique">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Secciones del sitio">
+        <h3 class="footer__title">Secciones</h3>
+        <ul class="footer__list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#ofertas">Ofertas</a></li>
+          <li><a href="#milwaukee">Milwaukee</a></li>
+          <li><a href="#nosotros">60 años de calidad</a></li>
+          <li><a href="#sucursal">Sucursal</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Atención al cliente">
+        <h3 class="footer__title">Atención</h3>
+        <ul class="footer__list">
+          <li><a href="#" data-wa="Hola! Quiero hacer una consulta a Ferretería Cacique.">Consultar por WhatsApp</a></li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Independencia%203199%2C%20Mar%20del%20Plata%2C%20Buenos%20Aires" target="_blank" rel="noopener noreferrer">Cómo llegar</a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="#milwaukee">Repuestos Milwaukee</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h3 class="footer__title">Contacto</h3>
+        <ul class="footer__contact">
+          <li>Av. Independencia 3199<br>(esq. San Lorenzo)</li>
+          <li>Mar del Plata, Buenos Aires</li>
+          <li>Lun a Vie · 07:30 a 18:00<br>Sáb · 08:00 a 13:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© <span id="year">2026</span> Ferretería Cacique. Todos los derechos reservados.</p>
+        <p>Mar del Plata · Argentina</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BOTONES FLOTANTES ===================== -->
+  <div class="float-stack">
+    <button class="float-btn float-btn--top" id="backToTop" type="button" aria-label="Volver arriba" tabindex="-1">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+    </button>
+    <a href="#" class="float-btn float-btn--wa" data-wa="Hola! Quiero hacer una consulta a Ferretería Cacique." aria-label="Escribinos por WhatsApp">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
