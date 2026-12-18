@@ -348,6 +348,7 @@ button {
 .hero__slide {
   position: relative;
   flex: 0 0 100%;
+  min-width: 0;
   height: 100%;
   display: flex;
   align-items: center;
@@ -1096,6 +1097,14 @@ button {
   justify-content: space-between;
   gap: 0.5rem 1.5rem;
 }
+.footer__credit a {
+  color: var(--light);
+  font-weight: 600;
+  transition: color var(--ease);
+}
+.footer__credit a:hover {
+  color: var(--orange);
+}
 
 /* =========================================================
    BOTONES FLOTANTES
@@ -1269,13 +1278,17 @@ button {
   }
   .hero__track {
     min-height: 600px;
+    align-items: stretch;
+  }
+  .hero__slide {
+    height: auto;
   }
   .hero__content {
     padding-top: 4.5rem;
     padding-bottom: 5.5rem;
   }
   .hero__title {
-    font-size: clamp(2.7rem, 13vw, 3.6rem);
+    font-size: clamp(2.1rem, 10.5vw, 3.6rem);
   }
   .hero__actions {
     width: 100%;
